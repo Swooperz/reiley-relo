@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reiley Relocation — Broomfield, CO → Mount Pleasant, SC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12211d; --ink-soft:#3a4f49; --paper:#eef2f0; --paper-2:#f7f9f8;
+  --card:#ffffff; --line:#d6dedb; --line-soft:#e6ecea;
+  --spruce:#0c2724; --spruce-2:#123a34;
+  --teal:#0b6a67; --teal-deep:#084f4d; --teal-tint:#d9ebe9;
+  --amber:#dc8422; --amber-tint:#fbe6d1;
+  --palmetto:#3e7c4f; --palmetto-tint:#dcecdf;
+  --alert:#c33b31; --alert-tint:#f7dedb;
+  --shadow:0 1px 2px rgba(18,33,29,.06),0 8px 24px rgba(18,33,29,.07);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Inter",system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:"Archivo",system-ui,sans-serif;margin:0;line-height:1.05;letter-spacing:-.01em}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+a{color:var(--teal-deep)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* ---------- top nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(12,39,36,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:56px}
+.brand{font-family:"Archivo";font-weight:900;color:#fff;font-size:15px;letter-spacing:.02em;white-space:nowrap}
+.brand span{color:var(--amber)}
+.navlinks{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{color:#cfe0dd;text-decoration:none;font-size:12.5px;font-weight:600;padding:7px 11px;border-radius:8px;white-space:nowrap}
+.navlinks a:hover{background:rgba(255,255,255,.09);color:#fff}
+.dep-chip{display:flex;align-items:center;gap:7px;background:var(--amber);color:#3a2409;
+  font-family:"JetBrains Mono";font-weight:700;font-size:12px;padding:6px 10px;border-radius:8px;white-space:nowrap}
+
+/* ---------- hero ---------- */
+.hero{background:
+   radial-gradient(120% 140% at 88% -10%, rgba(220,132,34,.22), transparent 55%),
+   radial-gradient(120% 120% at 0% 120%, rgba(11,106,103,.35), transparent 55%),
+   var(--spruce);
+  color:#eaf1ef;padding:44px 0 30px;position:relative;overflow:hidden}
+.eyebrow{font-family:"JetBrains Mono";font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#7fb3ad;margin-bottom:14px}
+.hero h1{font-size:clamp(30px,5.2vw,58px);font-weight:800;color:#fff;line-height:.98}
+.hero h1 .arrow{color:var(--amber);font-weight:900;padding:0 .12em}
+.hero-sub{margin-top:12px;color:#a9c6c1;max-width:640px;font-size:15px}
+.count-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.count{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 18px;min-width:150px}
+.count .lab{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8fbdb7;font-family:"JetBrains Mono"}
+.count .val{font-family:"Archivo";font-weight:900;font-size:30px;color:#fff;line-height:1;margin-top:6px}
+.count .val small{font-size:14px;font-weight:600;color:#a9c6c1;margin-left:4px}
+.count.hot .val{color:var(--amber)}
+
+/* ---------- route ribbon (signature) ---------- */
+.ribbon-card{margin-top:30px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);
+  border-radius:16px;padding:18px 12px 10px}
+.ribbon-head{display:flex;align-items:baseline;justify-content:space-between;padding:0 8px 6px;gap:10px;flex-wrap:wrap}
+.ribbon-head h3{color:#fff;font-size:15px;letter-spacing:.02em}
+.ribbon-head .legend{display:flex;gap:14px;font-size:11px;color:#a9c6c1;font-family:"JetBrains Mono";flex-wrap:wrap}
+.ribbon-head .legend span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.ribbon-scroll{overflow-x:auto;scrollbar-width:thin}
+svg.ribbon{display:block;min-width:820px;width:100%;height:170px}
+
+/* ---------- generic section ---------- */
+section{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head .knum{font-family:"JetBrains Mono";font-size:12px;color:var(--teal);letter-spacing:.14em}
+.sec-head h2{font-size:clamp(22px,3.4vw,34px);font-weight:800;margin-top:6px}
+.sec-head p{color:var(--ink-soft);max-width:520px;font-size:14px}
+.divider{height:1px;background:var(--line);border:0;margin:0}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+/* ---------- weather ---------- */
+#alert-banner{display:none;background:var(--alert-tint);border:1px solid var(--alert);border-left:5px solid var(--alert);
+  border-radius:12px;padding:14px 18px;margin-bottom:24px}
+#alert-banner.show{display:block}
+#alert-banner h4{color:var(--alert);font-size:15px;display:flex;align-items:center;gap:8px}
+#alert-banner ul{margin:8px 0 0;padding-left:20px;font-size:13.5px;color:#7a241d}
+.wx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px}
+.wx{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;position:relative;overflow:hidden}
+.wx .leg-tag{position:absolute;top:0;right:0;background:var(--teal-tint);color:var(--teal-deep);font-family:"JetBrains Mono";
+  font-size:10px;font-weight:700;padding:3px 8px;border-bottom-left-radius:8px;letter-spacing:.05em}
+.wx h4{font-size:15px}.wx .st{font-size:12px;color:var(--ink-soft);margin-top:2px}
+.wx .now{display:flex;align-items:center;gap:10px;margin-top:12px}
+.wx .icon{font-size:30px;line-height:1}
+.wx .temp{font-family:"Archivo";font-weight:900;font-size:30px}
+.wx .cond{font-size:12.5px;color:var(--ink-soft)}
+.wx .trip{margin-top:12px;padding-top:11px;border-top:1px dashed var(--line);font-size:12.5px}
+.wx .trip .d{font-family:"JetBrains Mono";font-weight:700;color:var(--teal-deep)}
+.wx .hl{font-family:"JetBrains Mono";font-weight:700}
+.wx .aflag{margin-top:10px;background:var(--alert-tint);color:var(--alert);font-size:11.5px;font-weight:600;
+  padding:6px 9px;border-radius:8px;display:none}
+.wx .aflag.show{display:block}
+.wx-note{font-size:12px;color:var(--ink-soft);margin-top:14px}
+
+/* ---------- legs ---------- */
+.leg{margin-bottom:18px;overflow:hidden}
+.leg-top{display:flex;align-items:stretch;cursor:pointer;user-select:none}
+.leg-daymark{background:var(--spruce);color:#fff;padding:20px;display:flex;flex-direction:column;justify-content:center;min-width:132px}
+.leg-daymark .dn{font-family:"JetBrains Mono";font-size:11px;letter-spacing:.14em;color:#7fb3ad}
+.leg-daymark .dd{font-family:"Archivo";font-weight:900;font-size:22px;margin-top:4px}
+.leg-daymark .dt2{font-size:11.5px;color:#a9c6c1;margin-top:2px}
+.leg-mid{flex:1;padding:18px 20px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.leg-mid h3{font-size:clamp(16px,2.3vw,21px)}
+.leg-route{font-size:12.5px;color:var(--ink-soft);margin-top:5px}
+.leg-stats{display:flex;gap:18px;margin-top:10px;flex-wrap:wrap}
+.leg-stats .s{font-family:"JetBrains Mono";font-size:12px}
+.leg-stats .s b{font-size:16px;color:var(--teal-deep)}
+.leg-stats .s span{color:var(--ink-soft);display:block;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.leg-toggle{display:flex;align-items:center;padding:0 22px;color:var(--teal);font-size:24px;font-family:"Archivo"}
+.leg-body{display:none;border-top:1px solid var(--line);padding:6px 4px 4px}
+.leg.open .leg-body{display:block}
+.leg.open .leg-toggle{transform:rotate(45deg)}
+.leg-sub{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.leg-col{padding:18px 22px}
+.leg-col+.leg-col{border-left:1px solid var(--line-soft)}
+.leg-col h5{font-family:"Archivo";font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.stop{display:flex;gap:11px;padding:9px 0;border-bottom:1px dashed var(--line-soft)}
+.stop:last-child{border-bottom:0}
+.stop .mi{font-family:"JetBrains Mono";font-size:11px;font-weight:700;color:var(--amber);min-width:52px;padding-top:2px}
+.stop .txt{font-size:13px;min-width:0}
+.stop .txt b{font-weight:600}
+.stop .txt .meta{color:var(--ink-soft);font-size:11.5px;display:block;margin-top:1px}
+.hours{display:inline-block;background:var(--amber-tint);color:#8a4d10;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:5px;margin-top:3px;font-family:"JetBrains Mono"}
+.pin{min-width:20px}
+.callout{background:var(--amber-tint);border:1px solid var(--amber);border-radius:10px;padding:13px 15px;margin:14px 22px;font-size:13px}
+.callout.teal{background:var(--teal-tint);border-color:var(--teal);color:#0a3d3b}
+.callout b{font-weight:700}
+.hotel-line{background:var(--palmetto-tint);border:1px solid var(--palmetto);border-radius:10px;padding:13px 16px;margin:14px 22px;font-size:13px}
+.hotel-line b{color:#2c5c39}
+
+/* ---------- routes ---------- */
+.route-card{padding:22px}
+.route-card h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.route-card .tag{font-family:"JetBrains Mono";font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:20px}
+.tag.primary{background:var(--teal);color:#fff}
+.tag.alt{background:var(--amber);color:#3a2409}
+.tag.bypass{background:var(--palmetto);color:#fff}
+.route-card p{font-size:13.5px;color:var(--ink-soft);margin:12px 0}
+.route-card .when{font-size:13px;background:var(--paper-2);border-radius:9px;padding:11px 13px;border:1px solid var(--line-soft)}
+.route-card .when b{color:var(--ink)}
+.route-card ul{margin:8px 0 0;padding-left:18px;font-size:13px;color:var(--ink-soft)}
+
+/* ---------- hotels table ---------- */
+.tbl-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+table.htbl{border-collapse:collapse;width:100%;min-width:720px;background:#fff;font-size:13px}
+table.htbl th{background:var(--spruce);color:#dfeae7;font-family:"Archivo";font-weight:700;font-size:11px;
+  letter-spacing:.06em;text-transform:uppercase;text-align:left;padding:12px 14px}
+table.htbl td{padding:12px 14px;border-top:1px solid var(--line-soft);vertical-align:top}
+table.htbl tr:nth-child(even) td{background:var(--paper-2)}
+.badge3{background:var(--palmetto);color:#fff;font-family:"JetBrains Mono";font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px}
+.badge-call{background:var(--amber);color:#3a2409;font-family:"JetBrains Mono";font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px}
+
+/* ---------- checklists ---------- */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.tab{font-family:"Archivo";font-weight:700;font-size:13px;padding:9px 15px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
+.tab.active{background:var(--spruce);color:#fff;border-color:var(--spruce)}
+.tab .cnt{font-family:"JetBrains Mono";font-size:10px;background:var(--teal-tint);color:var(--teal-deep);padding:1px 6px;border-radius:10px}
+.tab.active .cnt{background:rgba(255,255,255,.18);color:#fff}
+.panel{display:none}.panel.active{display:block}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.panel-head .when-lab{font-family:"JetBrains Mono";font-size:12px;color:var(--amber);font-weight:700}
+.pbar{flex:1;min-width:160px;height:8px;background:var(--line-soft);border-radius:10px;overflow:hidden;max-width:280px}
+.pbar i{display:block;height:100%;background:var(--palmetto);width:0;transition:width .3s}
+.checks{display:grid;gap:2px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-radius:10px;cursor:pointer;border:1px solid transparent}
+.chk:hover{background:var(--paper-2);border-color:var(--line-soft)}
+.chk input{appearance:none;min-width:20px;height:20px;border:2px solid var(--teal);border-radius:6px;margin-top:1px;cursor:pointer;position:relative;background:#fff}
+.chk input:checked{background:var(--palmetto);border-color:var(--palmetto)}
+.chk input:checked::after{content:"✓";position:absolute;color:#fff;font-size:13px;font-weight:800;left:3px;top:-2px}
+.chk span{font-size:13.5px}
+.chk.done span{text-decoration:line-through;color:var(--ink-soft)}
+.chk .tagx{font-family:"JetBrains Mono";font-size:10px;color:var(--amber);font-weight:700;background:var(--amber-tint);padding:1px 6px;border-radius:5px;margin-left:6px;white-space:nowrap}
+
+/* ---------- budget ---------- */
+.budget-top{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin-bottom:20px}
+.est-box{padding:20px}
+.est-box h4{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.est-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;font-size:13px}
+.est-row label{color:var(--ink-soft)}
+.est-row input{width:88px;font-family:"JetBrains Mono";font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;text-align:right}
+.est-out{background:var(--spruce);color:#fff;border-radius:10px;padding:14px 16px;margin-top:6px}
+.est-out .r{display:flex;justify-content:space-between;font-size:13px;padding:3px 0;color:#bcd4d0}
+.est-out .r b{color:#fff;font-family:"JetBrains Mono"}
+.est-out .r.tot{border-top:1px solid rgba(255,255,255,.16);margin-top:6px;padding-top:9px;font-size:15px}
+.est-out .r.tot b{color:var(--amber)}
+.roll{padding:20px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.roll .big{font-family:"Archivo";font-weight:900;font-size:40px;line-height:1}
+.roll .rl{display:flex;justify-content:space-between;font-size:13px;padding:6px 0;border-bottom:1px solid var(--line-soft)}
+.roll .rl:last-child{border-bottom:0}
+.roll .rl .v{font-family:"JetBrains Mono";font-weight:700}
+.over{color:var(--alert)!important}.under{color:var(--palmetto)!important}
+table.budget{border-collapse:collapse;width:100%;min-width:640px;background:#fff;font-size:13px}
+table.budget th{background:var(--spruce);color:#dfeae7;font-family:"Archivo";font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;text-align:left;padding:12px 14px}
+table.budget th.num{text-align:right}
+table.budget td{padding:8px 14px;border-top:1px solid var(--line-soft)}
+table.budget td.cat b{font-weight:600}
+table.budget td.cat span{display:block;font-size:11px;color:var(--ink-soft)}
+table.budget input{width:100%;font-family:"JetBrains Mono";font-size:13px;padding:7px 8px;border:1px solid var(--line);
+  border-radius:7px;text-align:right;background:#fff}
+table.budget input:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+table.budget tfoot td,table.budget tr.tot td{font-family:"Archivo";font-weight:800;font-size:15px;background:var(--paper-2);border-top:2px solid var(--spruce)}
+.budget-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn{font-family:"Archivo";font-weight:700;font-size:13px;padding:9px 16px;border-radius:9px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;color:var(--ink)}
+.btn.dark{background:var(--spruce);color:#fff;border-color:var(--spruce)}
+.btn:hover{filter:brightness(.97)}
+
+/* ---------- reference ---------- */
+.ref-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.ref{padding:18px 20px}
+.ref h4{font-size:14px;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.ref ul{margin:0;padding-left:18px;font-size:13px;color:var(--ink-soft)}
+.ref ul li{margin-bottom:5px}
+.ref .kit{list-style:none;padding:0}
+.ref .kit li{padding-left:22px;position:relative}
+.ref .kit li::before{content:"○";position:absolute;left:4px;color:var(--teal)}
+
+/* ---------- footer ---------- */
+footer{background:var(--spruce);color:#9fc0bb;padding:34px 0;font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{color:#fff;font-family:"Archivo"}
+
+/* ---------- responsive ---------- */
+@media(max-width:820px){
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .budget-top{grid-template-columns:1fr}
+  .leg-sub{grid-template-columns:1fr}
+  .leg-col+.leg-col{border-left:0;border-top:1px solid var(--line-soft)}
+  .leg-daymark{min-width:104px;padding:16px}
+  .leg-toggle{padding:0 14px}
+  .callout,.hotel-line{margin:14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media print{.nav,.ribbon-card,footer .navlinks{display:none}.hero{background:#0c2724!important;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand">REILEY<span>·</span>RELO</div>
+    <div class="navlinks">
+      <a href="#weather">Weather</a>
+      <a href="#itinerary">Itinerary</a>
+      <a href="#routes">Routes</a>
+      <a href="#hotels">Hotels</a>
+      <a href="#checklists">Checklists</a>
+      <a href="#budget">Budget</a>
+      <a href="#reference">Reference</a>
+    </div>
+    <div class="dep-chip"><span id="chip-depart">— days to roll</span></div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Cross-country move · 3 driving days · 2 vehicles · 3 dogs</div>
+    <h1>BROOMFIELD, CO <span class="arrow">→</span> MOUNT PLEASANT, SC</h1>
+    <p class="hero-sub">2017 Ashburton Way, 29466. Departing Tue Jul 21, arriving Thu Jul 23 — the day before your Fri Jul 24 closing. Three balanced legs, weather-aware, tuned to a Sequoia, an X5, a bullmastiff, and two Maltipoos.</p>
+
+    <div class="count-row">
+      <div class="count hot"><div class="lab">Depart Broomfield</div><div class="val" id="cd-depart">—</div></div>
+      <div class="count"><div class="lab">Arrive Mt. Pleasant</div><div class="val" id="cd-arrive">—</div></div>
+      <div class="count"><div class="lab">Closing day</div><div class="val" id="cd-close">—</div></div>
+      <div class="count"><div class="lab">Total distance</div><div class="val">1,690<small>mi</small></div></div>
+    </div>
+
+    <!-- SIGNATURE: route ribbon -->
+    <div class="ribbon-card">
+      <div class="ribbon-head">
+        <h3>The Route</h3>
+        <div class="legend">
+          <span><i class="dot" style="background:#dc8422"></i>gas / dog stop</span>
+          <span><i class="dot" style="background:#fff"></i>overnight</span>
+          <span><i class="dot" style="background:#c33b31"></i>gorge work zone</span>
+        </div>
+      </div>
+      <div class="ribbon-scroll">
+        <svg class="ribbon" viewBox="0 0 1000 170" role="img" aria-label="Route from Broomfield to Mount Pleasant with overnight stops in Kansas City and Lexington">
+          <!-- baseline road -->
+          <line x1="40" y1="92" x2="960" y2="92" stroke="#2f5a54" stroke-width="10" stroke-linecap="round"/>
+          <line x1="40" y1="92" x2="960" y2="92" stroke="#7fb3ad" stroke-width="2" stroke-dasharray="10 12"/>
+          <!-- day segment labels -->
+          <text x="185" y="150" fill="#7fb3ad" font-family="JetBrains Mono" font-size="12" text-anchor="middle">DAY 1 · 605 mi · ~9h</text>
+          <text x="500" y="150" fill="#7fb3ad" font-family="JetBrains Mono" font-size="12" text-anchor="middle">DAY 2 · 590 mi · ~8.5h</text>
+          <text x="815" y="150" fill="#7fb3ad" font-family="JetBrains Mono" font-size="12" text-anchor="middle">DAY 3 · 495 mi · ~8h</text>
+          <!-- gas/dog markers -->
+          <g fill="#dc8422">
+            <circle cx="140" cy="92" r="5"/><circle cx="250" cy="92" r="5"/>
+            <circle cx="430" cy="92" r="5"/><circle cx="560" cy="92" r="5"/>
+            <circle cx="720" cy="92" r="5"/><circle cx="880" cy="92" r="5"/>
+          </g>
+          <!-- gorge zone -->
+          <rect x="762" y="84" width="30" height="16" rx="3" fill="#c33b31" opacity=".85"/>
+          <text x="777" y="72" fill="#e88" font-family="JetBrains Mono" font-size="10" text-anchor="middle">GORGE</text>
+          <!-- start -->
+          <g>
+            <circle cx="40" cy="92" r="9" fill="#fff"/><circle cx="40" cy="92" r="4" fill="#0c2724"/>
+            <text x="40" y="40" fill="#fff" font-family="Archivo" font-weight="800" font-size="13" text-anchor="middle">Broomfield</text>
+            <text x="40" y="56" fill="#8fbdb7" font-family="JetBrains Mono" font-size="10" text-anchor="middle">CO · mi 0</text>
+          </g>
+          <!-- overnight 1 -->
+          <g>
+            <circle cx="370" cy="92" r="11" fill="#fff"/><circle cx="370" cy="92" r="5" fill="#dc8422"/>
+            <text x="370" y="40" fill="#fff" font-family="Archivo" font-weight="800" font-size="13" text-anchor="middle">Kansas City</text>
+            <text x="370" y="56" fill="#8fbdb7" font-family="JetBrains Mono" font-size="10" text-anchor="middle">NIGHT 1 · mi 605</text>
+          </g>
+          <!-- overnight 2 -->
+          <g>
+            <circle cx="660" cy="92" r="11" fill="#fff"/><circle cx="660" cy="92" r="5" fill="#dc8422"/>
+            <text x="660" y="40" fill="#fff" font-family="Archivo" font-weight="800" font-size="13" text-anchor="middle">Lexington</text>
+            <text x="660" y="56" fill="#8fbdb7" font-family="JetBrains Mono" font-size="10" text-anchor="middle">NIGHT 2 · mi 1195</text>
+          </g>
+          <!-- end -->
+          <g>
+            <circle cx="960" cy="92" r="9" fill="#dc8422"/><circle cx="960" cy="92" r="4" fill="#0c2724"/>
+            <text x="960" y="40" fill="#fff" font-family="Archivo" font-weight="800" font-size="13" text-anchor="end">Mt. Pleasant</text>
+            <text x="960" y="56" fill="#8fbdb7" font-family="JetBrains Mono" font-size="10" text-anchor="end">SC · mi 1690</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== WEATHER ===== -->
+<section id="weather">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">01 / LIVE</div><h2>Weather &amp; severe-storm watch</h2></div>
+      <p>Live conditions and the forecast for each leg-day, plus active NWS alerts across the whole corridor. Your I-70 crossing runs straight through summer tornado country — watch this before you lock the route.</p>
+    </div>
+
+    <div id="alert-banner">
+      <h4>⚠ Active NWS alerts on your corridor</h4>
+      <ul id="alert-list"></ul>
+    </div>
+
+    <div class="wx-grid" id="wx-grid"></div>
+    <p class="wx-note">Forecast dates populate as your trip enters the 16-day window. <b>Active alerts</b> are real-time — most useful on your driving days; if a tornado watch/warning appears over Kansas or Missouri, jump to <a href="#routes">Routes</a> and pre-stage the I-80 northern alternate. Data: Open-Meteo + api.weather.gov (no key, refreshes on load).</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== ITINERARY ===== -->
+<section id="itinerary">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">02 / DRIVE</div><h2>Day-by-day itinerary</h2></div>
+      <p>Tap any day to expand gas stops (Sequoia = regular / X5 = premium), dog breaks every ~2.5 hrs, POIs with hours, and the overnight. Times shift with two zone changes: MT→CT in Kansas, CT→ET in Kentucky.</p>
+    </div>
+    <div id="legs"></div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== ROUTES ===== -->
+<section id="routes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">03 / DECIDE</div><h2>Primary route &amp; alternates</h2></div>
+      <p>Default is the I-70 line you know. Two escape hatches: your I-80/Nebraska idea for Plains weather, and an I-81/I-26 bypass around the Pigeon River Gorge single-lane zone.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card route-card">
+        <h3>Primary <span class="tag primary">I-70 LINE</span></h3>
+        <p>I-76 → I-70 across KS to Kansas City → I-70 to St. Louis → I-64 through IL/IN to Louisville &amp; Lexington → I-75 to Knoxville → I-40 through the Gorge → I-26 to Charleston.</p>
+        <div class="when"><b>Use when:</b> no organized severe weather on the Plains and the Gorge is flowing. This is the shortest line at ~1,690 mi.</div>
+        <ul><li>Fastest, fewest miles</li><li>Hits KC &amp; Lexington overnights cleanly</li><li>Kansas Turnpike toll (Topeka→KC)</li></ul>
+      </div>
+      <div class="card route-card">
+        <h3>Northern alt <span class="tag alt">I-80 / NEBRASKA</span></h3>
+        <p>I-76 → I-80 east through Nebraska (Ogallala, Lincoln, Omaha) → I-29 south to KC, or push across Iowa/Missouri and drop into St. Louis. Rejoins the primary at KC/St. Louis.</p>
+        <div class="when"><b>Use when:</b> a tornado watch, derecho, or wall of storms is firing over Kansas on your travel day. I-80 keeps you north of the worst cells and adds only ~30–60 min to KC.</div>
+        <ul><li>Weather &amp; construction dodge</li><li>Flatter, more services at night</li><li>Decide the morning of, from the alerts above</li></ul>
+      </div>
+      <div class="card route-card">
+        <h3>Gorge bypass <span class="tag bypass">I-81 / I-26</span></h3>
+        <p>From Knoxville, take I-81 N to Kingsport, then I-26 E over the mountains straight into Asheville and on to Charleston — skipping the I-40 single-lane work zone entirely.</p>
+        <div class="when"><b>Use when:</b> you'd hit the Gorge after ~11am, on a Fri/Sat/Sun, or a holiday. Adds ~40 min but no 35-mph single-lane crawl behind trucks.</div>
+        <ul><li>Predictable timing for arrival day</li><li>One highway (I-26) most of the way</li><li>Still scenic; watch the Saluda 6% grade</li></ul>
+      </div>
+    </div>
+    <div class="callout teal" style="margin:24px 0 0;max-width:none">
+      <b>Gorge status (verify day-of):</b> I-40 through the Pigeon River Gorge (NC/TN line to Waynesville) is <b>open but under multi-year Helene reconstruction</b> — a ~7–12 mile stretch narrows to a single lane each way at 35 mph, with backups worst on Fri–Sun afternoons and holidays. You arrive Thursday, so leave Lexington by ~7:00 ET to clear it before midday. Check NCDOT DriveNC.gov the night before.
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== HOTELS ===== -->
+<section id="hotels">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">04 / SLEEP</div><h2>Large-dog hotels near the 8-hour marks</h2></div>
+      <p>The catch with your pack: most chains cap at <b>2 pets per room</b>, and you have three. Book a spot that takes 3 (or a suite / two rooms) and confirm the bullmastiff's weight <em>in writing</em> — a few "no aggressive breeds" policies list mastiffs.</p>
+    </div>
+    <div class="callout" style="margin:0 0 22px;max-width:none">
+      <b>The ace for a 3-dog room:</b> <b>Kimpton</b> hotels have no pet limit — any number, any size, any breed, no fee. If a Kimpton sits near either overnight, it's your easiest yes. Otherwise the picks below explicitly allow three dogs or reliably grant an exception for two 12-lb Maltipoos when you call ahead.
+    </div>
+    <div class="tbl-scroll">
+      <table class="htbl">
+        <thead><tr><th>Stop</th><th>Hotel</th><th>Dog policy</th><th>Pet fee</th><th>Why it fits</th></tr></thead>
+        <tbody>
+          <tr><td><b>Night 1</b><br>Kansas City / Independence</td><td>The Fontaine (KC Plaza)</td><td><span class="badge3">3 DOGS</span> any size</td><td>~$75 / pet / stay</td><td>Rare 3-pet policy with no weight cap — the clean answer for your pack. Rooftop, Plaza dog walks.</td></tr>
+          <tr><td>Night 1</td><td>Loews Kansas City</td><td>2 pets, any size <span class="badge-call">CALL FOR 3</span></td><td>~$50 / stay</td><td>Gourmet pet program; usually flexible on a 3rd small dog. Downtown.</td></tr>
+          <tr><td>Night 1</td><td>Origin KC Riverfront (Wyndham)</td><td>2 pets up to 100 lb <span class="badge-call">CALL FOR 3</span></td><td>~$50 / pet</td><td>Explicit 100-lb allowance covers the bullmastiff; on-site off-leash area.</td></tr>
+          <tr><td>Night 1</td><td>Comfort Suites Independence</td><td>2 pets, any size <span class="badge-call">CALL FOR 3</span></td><td>~$50 / pet</td><td>Right on the I-70 eastbound path — no downtown detour next morning. <em>Note: Independence has a pit-bull ban; bullmastiff is fine.</em></td></tr>
+          <tr><td><b>Night 2</b><br>Lexington, KY</td><td>Drury Inn &amp; Suites Lexington</td><td>2 pets <span class="badge-call">CALL FOR 3</span></td><td>~$0–35</td><td>Free evening "Kickback" meal &amp; hot breakfast — dinner sorted without unloading dogs.</td></tr>
+          <tr><td>Night 2</td><td>La Quinta by Wyndham Lexington</td><td>2 pets, generous <span class="badge-call">CALL FOR 3</span></td><td>often $0</td><td>Chain built around pet travel; front desks routinely OK a third small dog.</td></tr>
+          <tr><td>Night 2</td><td>Red Roof Inn Lexington</td><td>1 pet free; more by OK</td><td>$0 base</td><td>Budget fallback; call to clear all three. Easy ground-floor in/out.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="wx-note">Fees and policies drift — reconfirm by phone when you book and again 48 hrs out. Ask specifically: "Three dogs, one is a 100-lb bullmastiff — confirmed OK, and is there a grassy relief area?" Get the rep's name.</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== CHECKLISTS ===== -->
+<section id="checklists">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">05 / PREP</div><h2>Countdown checklists</h2></div>
+      <p>Checks save to this device automatically. You're ~2 weeks out today, so the 3-week list is your catch-up and the 2-week list is live.</p>
+    </div>
+    <div class="tabs" id="chk-tabs"></div>
+    <div id="chk-panels"></div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== BUDGET ===== -->
+<section id="budget">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">06 / SPEND</div><h2>Budget tracker</h2></div>
+      <p>Estimates are pre-filled from current pump prices and your two vehicles' real-world mpg. Enter actuals at each stop — totals and over/under update live and save to this device.</p>
+    </div>
+
+    <div class="budget-top">
+      <div class="card est-box">
+        <h4>⛽ Fuel estimator</h4>
+        <div class="est-row"><label>Total trip miles</label><input class="mono" id="f-miles" type="number" value="1690"></div>
+        <div class="est-row"><label>Regular $/gal (Sequoia)</label><input class="mono" id="f-reg" type="number" step="0.01" value="3.90"></div>
+        <div class="est-row"><label>Premium $/gal (X5)</label><input class="mono" id="f-prem" type="number" step="0.01" value="4.55"></div>
+        <div class="est-row"><label>Sequoia mpg (loaded)</label><input class="mono" id="f-seq" type="number" value="15"></div>
+        <div class="est-row"><label>X5 mpg (loaded)</label><input class="mono" id="f-x5" type="number" value="24"></div>
+        <div class="est-out">
+          <div class="r">Sequoia (regular) <b id="o-seq">$0</b></div>
+          <div class="r">X5 (premium) <b id="o-x5">$0</b></div>
+          <div class="r tot">Combined fuel <b id="o-fuel">$0</b></div>
+        </div>
+      </div>
+      <div class="card roll">
+        <div>
+          <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)">Projected trip cost</div>
+          <div class="big mono" id="roll-est">$0</div>
+        </div>
+        <div class="rl"><span>Estimated total</span><span class="v" id="roll-est2">$0</span></div>
+        <div class="rl"><span>Actual so far</span><span class="v" id="roll-act">$0</span></div>
+        <div class="rl"><span>Variance</span><span class="v" id="roll-var">$0</span></div>
+        <div style="font-size:11.5px;color:var(--ink-soft)">Moving truck / container is separate — add your quote in the table.</div>
+      </div>
+    </div>
+
+    <div class="tbl-scroll">
+      <table class="budget" id="budget-tbl">
+        <thead><tr><th>Category</th><th class="num">Estimated</th><th class="num">Actual</th></tr></thead>
+        <tbody id="budget-body"></tbody>
+        <tr class="tot"><td>Total</td><td class="num mono" id="bt-est">$0</td><td class="num mono" id="bt-act">$0</td></tr>
+      </table>
+    </div>
+    <div class="budget-actions">
+      <button class="btn dark" id="btn-fuel">Push fuel estimate → table</button>
+      <button class="btn" onclick="window.print()">Print / save PDF</button>
+      <button class="btn" id="btn-reset">Reset actuals</button>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ===== REFERENCE ===== -->
+<section id="reference">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="knum">07 / KEEP</div><h2>Reference &amp; what I'd add</h2></div>
+      <p>The stuff that saves the day when something goes sideways at mile 900 with three dogs in July heat.</p>
+    </div>
+    <div class="ref-grid">
+      <div class="card ref">
+        <h4>🐾 Dog road kit</h4>
+        <ul class="kit">
+          <li>Vaccination + rabies records (paper &amp; phone)</li>
+          <li>Meds, plus 3-day buffer; anti-nausea if prone</li>
+          <li>Crash-tested harnesses / crates fit to each car</li>
+          <li>Collapsible bowls + 3+ gal water jug</li>
+          <li>Their normal food (no on-road brand switch)</li>
+          <li>Poop bags, towels, enzyme cleaner, lint roller</li>
+          <li>Cooling mat / shade cloth for the bullmastiff</li>
+          <li>Recent photo of each dog (in case one bolts)</li>
+          <li>Updated microchip + tag with SC address</li>
+        </ul>
+      </div>
+      <div class="card ref">
+        <h4>🏥 Emergency vets — save before you go</h4>
+        <ul>
+          <li><b>KC area:</b> BluePearl Pet Hospital (24/7, multiple metro locations) — save number Night 1.</li>
+          <li><b>Mid-Missouri:</b> Mizzou Veterinary Health Center, Columbia (24/7 ER) — on the Day-2 line.</li>
+          <li><b>Charleston area:</b> a 24-hr emergency/specialty hospital (e.g., Charleston Veterinary Referral Center) — confirm the current one nearest Mt. Pleasant &amp; save it.</li>
+          <li>Verify each is still open &amp; note hours — search "24 hour emergency vet near [city]" the week before.</li>
+        </ul>
+      </div>
+      <div class="card ref">
+        <h4>🚗 Vehicle prep &amp; on-road</h4>
+        <ul>
+          <li>Both cars: oil, coolant, A/C, tires + spare, wipers before departure.</li>
+          <li>Brakes matter on the Saluda 6% descent (I-26) — don't ride them; low gear.</li>
+          <li>Sequoia: keep above ¼ tank across rural KS (long service gaps).</li>
+          <li>X5: premium only; carry the wheel-lock key + tire kit.</li>
+          <li>Roadside: confirm coverage (BMW Roadside / AAA); save the number.</li>
+          <li>Check tire pressure at fuel stops — heat + load raises it.</li>
+        </ul>
+      </div>
+      <div class="card ref">
+        <h4>📋 Closing day — Fri Jul 24</h4>
+        <ul>
+          <li>Arrive Thu with docs <b>in the car, not the moving truck</b>.</li>
+          <li>Bring: photo ID, wire/cashier's-check confirmation, SC homeowners binder.</li>
+          <li>Verify wire instructions by phone with the title company — never trust email alone.</li>
+          <li>Do the final walk-through before signing.</li>
+          <li>Confirm SC utilities (esp. A/C) turned on for the 24th–25th.</li>
+        </ul>
+      </div>
+      <div class="card ref">
+        <h4>🌡️ July-heat rules</h4>
+        <ul>
+          <li>Never leave dogs in a parked car — even 2 minutes, even in shade.</li>
+          <li>Test asphalt with your hand; hot pavement burns paws — grass only.</li>
+          <li>Water at every stop; watch the bullmastiff for heat stress (heavy panting, drooling, wobbliness).</li>
+          <li>Pre-cool the car before loading dogs after a stop.</li>
+        </ul>
+      </div>
+      <div class="card ref">
+        <h4>💡 Also worth doing</h4>
+        <ul>
+          <li>Google Maps offline for CO→SC — dead zones in west KS &amp; the Gorge.</li>
+          <li>GasBuddy for cheapest premium along the route.</li>
+          <li>SC vehicle re-registration + property tax on both cars — budget for it after arrival.</li>
+          <li>USPS mail forwarding start date = Jul 24.</li>
+          <li>Keep a printed copy of this plan in each car.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Built for the <b>Reiley relocation</b> · Jul 21–24, 2026 · verify hours, prices &amp; road status before you rely on them.</div>
+    <div>Live data: Open-Meteo · api.weather.gov · <b>refresh the page to update</b></div>
+  </div>
+</footer>
+
+<script>
+/* ---------- persistence (localStorage w/ in-memory fallback) ---------- */
+const store=(()=>{let mem={},ok=true;try{localStorage.setItem('__t','1');localStorage.removeItem('__t');}catch(e){ok=false;}
+  return{get:k=>{try{return ok?localStorage.getItem(k):(mem[k]??null);}catch(e){return mem[k]??null;}},
+         set:(k,v)=>{try{ok?localStorage.setItem(k,v):(mem[k]=v);}catch(e){mem[k]=v;}}};})();
+
+/* ---------- countdowns ---------- */
+function daysUntil(iso){const now=new Date();const t=new Date(iso+'T07:00:00');
+  return Math.ceil((t-now)/86400000);}
+function setCounts(){
+  const dep=daysUntil('2026-07-21'),arr=daysUntil('2026-07-23'),cls=daysUntil('2026-07-24');
+  const fmt=(n,lab)=>n>0?`${n}<small>${lab}</small>`:(n===0?'today':'done');
+  document.getElementById('cd-depart').innerHTML=fmt(dep,'days');
+  document.getElementById('cd-arrive').innerHTML=fmt(arr,'days');
+  document.getElementById('cd-close').innerHTML=fmt(cls,'days');
+  document.getElementById('chip-depart').textContent=dep>0?`${dep} days to roll`:(dep===0?'rolling today':'on the road');
+}
+setCounts();
+
+/* ================= WEATHER ================= */
+const WX=[
+  {name:'Broomfield',state:'CO · start',lat:39.92,lon:-105.09,date:'2026-07-21',leg:'DAY 1 AM'},
+  {name:'Salina',state:'KS · Plains',lat:38.84,lon:-97.61,date:'2026-07-21',leg:'DAY 1'},
+  {name:'Kansas City',state:'MO · Night 1',lat:39.09,lon:-94.42,date:'2026-07-21',leg:'NIGHT 1'},
+  {name:'St. Louis',state:'MO · Plains',lat:38.63,lon:-90.20,date:'2026-07-22',leg:'DAY 2'},
+  {name:'Lexington',state:'KY · Night 2',lat:38.04,lon:-84.50,date:'2026-07-22',leg:'NIGHT 2'},
+  {name:'Asheville',state:'NC · the Gorge',lat:35.60,lon:-82.55,date:'2026-07-23',leg:'DAY 3'},
+  {name:'Mount Pleasant',state:'SC · arrival',lat:32.83,lon:-79.83,date:'2026-07-23',leg:'ARRIVE'}
+];
+const WMO={0:['☀️','Clear'],1:['🌤️','Mostly clear'],2:['⛅','Partly cloudy'],3:['☁️','Overcast'],
+ 45:['🌫️','Fog'],48:['🌫️','Fog'],51:['🌦️','Drizzle'],53:['🌦️','Drizzle'],55:['🌦️','Drizzle'],
+ 61:['🌧️','Rain'],63:['🌧️','Rain'],65:['🌧️','Heavy rain'],71:['🌨️','Snow'],73:['🌨️','Snow'],75:['🌨️','Snow'],
+ 80:['🌦️','Showers'],81:['🌦️','Showers'],82:['⛈️','Heavy showers'],95:['⛈️','Thunderstorm'],96:['⛈️','T-storm + hail'],99:['⛈️','Severe storm']};
+function wmo(c){return WMO[c]||['🌡️','—'];}
+
+function renderWx(){
+  const g=document.getElementById('wx-grid');
+  g.innerHTML=WX.map((w,i)=>`
+    <div class="wx" id="wx-${i}">
+      <div class="leg-tag">${w.leg}</div>
+      <h4>${w.name}</h4><div class="st">${w.state}</div>
+      <div class="now"><div class="icon" id="wi-${i}">⏳</div>
+        <div><div class="temp mono" id="wt-${i}">—</div><div class="cond" id="wc-${i}">loading…</div></div></div>
+      <div class="trip"><span class="d">${w.date.slice(5)} forecast:</span> <span id="wf-${i}">checking window…</span></div>
+      <div class="aflag" id="wa-${i}"></div>
+    </div>`).join('');
+}
+renderWx();
+
+async function loadWx(){
+  const alerts=[];
+  await Promise.all(WX.map(async (w,i)=>{
+    // forecast
+    try{
+      const u=`https://api.open-meteo.com/v1/forecast?latitude=${w.lat}&longitude=${w.lon}`+
+        `&current=temperature_2m,weather_code,wind_speed_10m`+
+        `&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max`+
+        `&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto&forecast_days=16`;
+      const r=await fetch(u);const d=await r.json();
+      const [ic,cond]=wmo(d.current.weather_code);
+      document.getElementById('wi-'+i).textContent=ic;
+      document.getElementById('wt-'+i).textContent=Math.round(d.current.temperature_2m)+'°';
+      document.getElementById('wc-'+i).textContent=`${cond} · wind ${Math.round(d.current.wind_speed_10m)} mph`;
+      const idx=d.daily.time.indexOf(w.date);
+      const fEl=document.getElementById('wf-'+i);
+      if(idx>=0){
+        const[fi,fc]=wmo(d.daily.weather_code[idx]);
+        fEl.innerHTML=`${fi} <span class="hl">${Math.round(d.daily.temperature_2m_max[idx])}°/${Math.round(d.daily.temperature_2m_min[idx])}°</span> · ${fc} · ${d.daily.precipitation_probability_max[idx]??0}% precip`;
+      }else{fEl.textContent='outside 16-day window — check back closer to departure';}
+    }catch(e){
+      document.getElementById('wi-'+i).textContent='⚠️';
+      document.getElementById('wc-'+i).textContent='forecast unavailable';
+    }
+    // active alerts
+    try{
+      const ar=await fetch(`https://api.weather.gov/alerts/active?point=${w.lat},${w.lon}`,{headers:{'Accept':'application/geo+json'}});
+      const ad=await ar.json();
+      if(ad.features&&ad.features.length){
+        const ev=[...new Set(ad.features.map(f=>f.properties.event))];
+        const el=document.getElementById('wa-'+i);
+        el.textContent='⚠ '+ev.join(' · ');el.classList.add('show');
+        ev.forEach(e=>alerts.push(`${w.name}, ${w.state.split(' ')[0]}: ${e}`));
+      }
+    }catch(e){/* NWS unreachable — silent */}
+  }));
+  if(alerts.length){
+    document.getElementById('alert-banner').classList.add('show');
+    document.getElementById('alert-list').innerHTML=[...new Set(alerts)].map(a=>`<li>${a}</li>`).join('');
+  }
+}
+loadWx();
+
+/* ================= ITINERARY ================= */
+const LEGS=[
+ {dn:'DAY 1 · TUE JUL 21',dd:'Broomfield → Kansas City',dt:'Depart ~6:30 MT',
+  title:'High Plains sprint across Kansas',route:'I-76 E → I-70 E · Limon · Colby · Hays · Salina · Topeka · Independence, MO',
+  mi:'605',hr:'~9h',zone:'MT → CT (lose 1h at KS line)',
+  gas:[
+    {mi:'~230',t:'<b>Colby, KS</b> — fuel both cars',m:'First real refuel; Sequoia will be near ½. Regular + premium available.'},
+    {mi:'~450',t:'<b>Salina, KS</b> — fuel + lunch',m:'Top off both; Sequoia thirsty in wind. Lunch break here.'},
+    {mi:'~540',t:'Topeka (optional top-off)',m:'Before the Kansas Turnpike toll stretch into KC.'}
+  ],
+  dog:[
+    {mi:'~90',t:'Limon, CO — quick leg-stretch',m:'Grass at the travel plaza; short potty + water.'},
+    {mi:'~230',t:'Colby, KS — walk + water',m:'Combine with fuel; 15-min walk for all three.'},
+    {mi:'~450',t:'Salina, KS — long break',m:'Longest midday stop; real walk, feed if scheduled, shade for the bullmastiff.'},
+    {mi:'~580',t:'Bonner Springs / Legends',m:'Last stretch before hotel; burn energy so they settle.'}
+  ],
+  poi:[
+    {t:'Oakley, KS — giant Buffalo Bill & bison statue',h:'Roadside · 24/7',m:'2-min photo right off I-70; big bronze, easy dog stretch nearby.'},
+    {t:'Monument Rocks (Chalk Pyramids), S of Oakley',h:'Dawn–dusk · free',m:'25 mi detour on gravel — only if ahead of schedule. Skip if tight.'},
+    {t:'Fort Hays / Hays, KS',h:'grounds open',m:'Historic fort; good grassy walk if you want a stop with a story.'}
+  ],
+  hotel:'<b>Night 1 — Kansas City / Independence.</b> Book a 3-dog room (The Fontaine takes three; others: call to clear all three + the 100-lb bullmastiff). Independence keeps you on the I-70 eastbound line for a clean Day-2 start.'},
+
+ {dn:'DAY 2 · WED JUL 22',dd:'Kansas City → Lexington',dt:'Depart ~7:00 CT',
+  title:'Missouri, the Arch, and into bluegrass',route:'I-70 E → St. Louis → I-64 E through IL/IN → Louisville → I-64 → Lexington, KY',
+  mi:'590',hr:'~8.5h',zone:'CT → ET (lose 1h near Louisville)',
+  gas:[
+    {mi:'~125',t:'<b>Columbia / Kingdom City, MO</b>',m:'Fuel both; big travel plazas at Kingdom City.'},
+    {mi:'~340',t:'<b>Effingham, IL</b> — fuel + lunch',m:'Classic I-64/I-70 crossroads stop; top off before the KY stretch.'},
+    {mi:'~510',t:'Louisville, KY area',m:'Last fuel before Lexington; premium widely available.'}
+  ],
+  dog:[
+    {mi:'~120',t:'Columbia, MO — walk + water',m:'Combine with fuel; Mizzou 24-hr ER vet is here if needed.'},
+    {mi:'~250',t:'St. Louis riverfront — quick stop',m:'Leg-stretch near the Arch grounds; dogs stay leashed outside.'},
+    {mi:'~340',t:'Effingham, IL — long midday break',m:'Feed + real walk; halfway point of the day.'},
+    {mi:'~510',t:'Louisville, KY — pre-hotel walk',m:'Waterfront Park is dog-friendly if timing allows.'}
+  ],
+  poi:[
+    {t:'Gateway Arch, St. Louis',h:'Grounds 24/7 · tram ~9a–6p',m:'Dogs not allowed inside/on tram — do a riverfront photo, keep it moving. Verify tram hours if you want the top.'},
+    {t:'Louisville Slugger Museum',h:'~9a–5p',m:'Big-bat photo out front is free & always there; dogs stay outside.'},
+    {t:'Zone change reminder',h:'CT→ET',m:'You lose an hour near Louisville — recompute your hotel ETA and any closing-time errands.'}
+  ],
+  hotel:'<b>Night 2 — Lexington, KY.</b> Drury Inn (free dinner + breakfast, no unloading dogs to eat) or La Quinta. Call ahead for the third dog. Sets up a shorter, mountain-first Day 3.'},
+
+ {dn:'DAY 3 · THU JUL 23',dd:'Lexington → Mount Pleasant',dt:'Depart ~7:00 ET — beat the Gorge',
+  title:'Mountains, the Gorge, and the Lowcountry',route:'I-75 S → Knoxville → I-40 E (Pigeon River Gorge) → Asheville → I-26 E → Charleston / Mt. Pleasant',
+  mi:'495',hr:'~8h (+Gorge delay)',zone:'ET all day',
+  gas:[
+    {mi:'~180',t:'<b>Knoxville, TN</b> — fuel + walk',m:'Fuel BEFORE the Gorge; you want a full tank going into the single-lane zone.'},
+    {mi:'~300',t:'<b>Asheville, NC</b> — fuel (reward stop)',m:'Right after the Gorge — celebrate clearing it. Very dog-friendly town.'},
+    {mi:'~400',t:'Spartanburg / Columbia, SC',m:'Last fuel before the final push to the coast.'}
+  ],
+  dog:[
+    {mi:'~85',t:'London / Corbin, KY — walk',m:'Before the mountains; quick potty + water.'},
+    {mi:'~180',t:'Knoxville, TN — World\'s Fair Park',m:'Combine with fuel; open green space for a real walk.'},
+    {mi:'~300',t:'Asheville, NC — long break',m:'After the Gorge: French Broad greenway or a brewery patio. Biggest afternoon break.'},
+    {mi:'~400',t:'Spartanburg/Columbia, SC',m:'Final leg-stretch before the last ~2 hrs to the coast.'}
+  ],
+  poi:[
+    {t:'Pigeon River Gorge work zone (I-40, NC)',h:'single lane · 35 mph',m:'~7–12 mi bottleneck. Leave Lexington by 7:00 to clear before midday. If running late, take the I-81/I-26 bypass (see Routes).'},
+    {t:'Asheville, NC',h:'dog-friendly town',m:'Great decompression stop; patios welcome dogs. Watch time — you still have ~3.5 hrs to go.'},
+    {t:'Saluda Grade, I-26 E',h:'6% descent',m:'Steepest mainline grade in the East — low gear, don\'t ride the brakes with a loaded SUV.'}
+  ],
+  hotel:'<b>Arrive Mt. Pleasant ~4–6 ET.</b> Day before your Fri Jul 24 closing. Keep closing docs in the car. Confirm SC utilities (A/C!) are on. Do a hard dog-walk — they\'ve earned it.'}
+];
+
+function stopRow(s,pin){return `<div class="stop"><div class="mi mono">${s.mi||''}</div>
+  <div class="txt"><b>${s.t}</b>${s.h?`<span class="hours">${s.h}</span>`:''}
+  ${s.m?`<span class="meta">${s.m}</span>`:''}</div></div>`;}
+
+document.getElementById('legs').innerHTML=LEGS.map((l,i)=>`
+ <div class="card leg" id="leg-${i}">
+   <div class="leg-top" data-i="${i}">
+     <div class="leg-daymark"><div class="dn">${l.dn}</div><div class="dd">${l.dd.split('→')[0]}→</div><div class="dt2">${l.dt}</div></div>
+     <div class="leg-mid">
+       <h3>${l.title}</h3>
+       <div class="leg-route">${l.route}</div>
+       <div class="leg-stats">
+         <div class="s"><b>${l.mi}</b><span>miles</span></div>
+         <div class="s"><b>${l.hr}</b><span>drive</span></div>
+         <div class="s"><b>${l.gas.length}</b><span>gas stops</span></div>
+         <div class="s"><b>${l.dog.length}</b><span>dog breaks</span></div>
+       </div>
+     </div>
+     <div class="leg-toggle">+</div>
+   </div>
+   <div class="leg-body">
+     <div class="leg-sub">
+       <div class="leg-col">
+         <h5>⛽ Fuel — Sequoia (reg) · X5 (prem)</h5>${l.gas.map(s=>stopRow(s)).join('')}
+       </div>
+       <div class="leg-col">
+         <h5>🐾 Dog breaks — every ~2.5 hrs</h5>${l.dog.map(s=>stopRow(s)).join('')}
+       </div>
+     </div>
+     <div class="leg-sub">
+       <div class="leg-col" style="grid-column:1/-1;border-top:1px solid var(--line-soft)">
+         <h5>📍 Points of interest — mind the hours</h5>${l.poi.map(s=>stopRow(s)).join('')}
+       </div>
+     </div>
+     <div class="callout teal"><b>Zone:</b> ${l.zone}</div>
+     <div class="hotel-line">${l.hotel}</div>
+   </div>
+ </div>`).join('');
+
+document.querySelectorAll('.leg-top').forEach(t=>t.addEventListener('click',()=>{
+  document.getElementById('leg-'+t.dataset.i).classList.toggle('open');}));
+document.getElementById('leg-0').classList.add('open');
+
+/* ================= CHECKLISTS ================= */
+const CHK={
+ '3wk':{lab:'Target ~Jun 30',items:[
+   ['Confirm closing date/time + get wire instructions by phone','wire-fraud'],
+   ['Book Night 1 (KC) & Night 2 (Lexington) — confirm 3 dogs + bullmastiff in writing','dogs'],
+   ['Reserve movers / truck / container; lock dates',''],
+   ['Vet visit: checkup, refill meds, get vaccination + rabies records',''],
+   ['Update microchip registration + ID tags to SC address',''],
+   ['Start change-of-address list (USPS, banks, DMV, insurance, Progress payroll)',''],
+   ['Service both vehicles: oil, tires, brakes, coolant, A/C',''],
+   ['Research SC vehicle registration + vehicle property tax','SC']
+ ]},
+ '2wk':{lab:'Target ~Jul 7 — live now',items:[
+   ['Call each hotel to reconfirm pet acceptance for all three dogs','dogs'],
+   ['Refill 3 weeks of dog food + meds so you\'re not brand-hunting on the road',''],
+   ['Fit-test crates / harnesses / tethers in both cars; assign dog→car',''],
+   ['Schedule CO utility shutoff + SC turn-on for ~Jul 24–25','A/C'],
+   ['Install GasBuddy; sort Kansas Turnpike toll payment',''],
+   ['Download Google Maps offline for CO→SC (dead zones)',''],
+   ['Confirm home internet transfer; label boxes; photograph valuables','']
+ ]},
+ '1wk':{lab:'Target ~Jul 14',items:[
+   ['Print + phone-save all vet records; pack meds in a carry bag',''],
+   ['Confirm mover arrival + Jul 24 closing walkthrough time',''],
+   ['Build road first-aid kit (dogs + humans); refill human Rx',''],
+   ['Reconfirm SC utilities ON before arrival (A/C in July)','A/C'],
+   ['Get cash for tolls + tips (small bills)',''],
+   ['Wash cars, check tire pressure + fluids, test A/C in both',''],
+   ['Check the weather trend here — if Plains storms build, pre-stage I-80','weather'],
+   ['Pack a "Day 1 open-first" bag: bowls, leashes, bags, meds, docs, chargers','']
+ ]},
+ 'day':{lab:'Mon Jul 20 — day before',items:[
+   ['Load cars; keep dog kit + valuables + closing docs OUT of the moving truck','docs'],
+   ['Freeze water; fill dog water jugs; prep cooler',''],
+   ['Fuel both vehicles to full tonight',''],
+   ['Reconfirm Night 1 hotel + note check-in / front-desk hours',''],
+   ['Recheck weather + NWS alerts here; lock route (primary vs I-80)','weather'],
+   ['Charge everything; set alarms for ~6:30 MT depart',''],
+   ['Hard exercise for all three dogs so they settle in the car',''],
+   ['Stage closing docs: photo ID, wire/check confirmation, SC insurance binder','docs']
+ ]},
+ 'road':{lab:'Each driving day',items:[
+   ['Depart on target (Day 3: leave Lexington by 7:00 ET for the Gorge)','gorge'],
+   ['Dog break every ~2.5 hrs: water, walk, potty, paw check',''],
+   ['NEVER leave dogs in the parked car — July heat','heat'],
+   ['Keep Sequoia above ¼ tank; premium for the X5',''],
+   ['Check tire pressure/temp at fuel stops (heat + load)',''],
+   ['Log fuel + expenses in the Budget tab at each stop',''],
+   ['Recheck NWS alerts midday; reroute if tornado watch ahead','weather'],
+   ['Confirm next hotel by mid-afternoon; note their closing times',''],
+   ['Adjust ETAs for zone changes: MT→CT→ET','zones']
+ ]}
+};
+const CHK_ORDER=[['3wk','3 weeks'],['2wk','2 weeks'],['1wk','1 week'],['day','Day before'],['road','On the road']];
+const tabsEl=document.getElementById('chk-tabs'),panelsEl=document.getElementById('chk-panels');
+CHK_ORDER.forEach(([k,label],idx)=>{
+  const items=CHK[k].items;
+  const tab=document.createElement('button');tab.className='tab'+(idx===1?' active':'');
+  tab.innerHTML=`${label} <span class="cnt" id="cnt-${k}">0/${items.length}</span>`;
+  tab.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+    tab.classList.add('active');document.getElementById('panel-'+k).classList.add('active');});
+  tabsEl.appendChild(tab);
+
+  const panel=document.createElement('div');panel.className='panel'+(idx===1?' active':'');panel.id='panel-'+k;
+  panel.innerHTML=`<div class="panel-head"><span class="when-lab">${CHK[k].lab}</span>
+     <div class="pbar"><i id="bar-${k}"></i></div></div><div class="checks" id="checks-${k}"></div>`;
+  panelsEl.appendChild(panel);
+  const box=panel.querySelector('#checks-'+k);
+  items.forEach((it,i)=>{
+    const id=`${k}-${i}`,done=store.get('chk-'+id)==='1';
+    const row=document.createElement('label');row.className='chk'+(done?' done':'');
+    row.innerHTML=`<input type="checkbox" ${done?'checked':''} data-id="${id}" data-k="${k}">
+      <span>${it[0]}${it[1]?`<span class="tagx">${it[1]}</span>`:''}</span>`;
+    box.appendChild(row);
+  });
+});
+function refreshChk(k){
+  const items=CHK[k].items;let n=0;
+  items.forEach((_,i)=>{if(store.get(`chk-${k}-${i}`)==='1')n++;});
+  document.getElementById('cnt-'+k).textContent=`${n}/${items.length}`;
+  document.getElementById('bar-'+k).style.width=(n/items.length*100)+'%';
+}
+CHK_ORDER.forEach(([k])=>refreshChk(k));
+document.querySelectorAll('.chk input').forEach(inp=>inp.addEventListener('change',e=>{
+  const {id,k}=e.target.dataset;
+  store.set('chk-'+id,e.target.checked?'1':'0');
+  e.target.closest('.chk').classList.toggle('done',e.target.checked);
+  refreshChk(k);
+}));
+
+/* ================= BUDGET ================= */
+const BUD=[
+ ['Fuel — both vehicles','Sequoia (reg) + X5 (premium), ~1,690 mi',760],
+ ['Lodging — 2 nights','room + pet fees for 3 dogs',540],
+ ['Food — 3 days','2 adults, on-road meals',225],
+ ['Pet supplies / buffer','water, waste bags, extra pet fees',100],
+ ['Tolls','Kansas Turnpike + misc',25],
+ ['Moving truck / container','enter your quote',0],
+ ['Contingency','vet, repair, weather delay night',400],
+ ['Misc / closing-day','fill as needed',0]
+];
+const body=document.getElementById('budget-body');
+BUD.forEach((r,i)=>{
+  const est=store.get(`bud-est-${i}`)??r[2];
+  const act=store.get(`bud-act-${i}`)??'';
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td class="cat"><b>${r[0]}</b><span>${r[1]}</span></td>
+    <td class="num"><input class="mono" type="number" data-t="est" data-i="${i}" value="${est}"></td>
+    <td class="num"><input class="mono" type="number" data-t="act" data-i="${i}" value="${act}" placeholder="—"></td>`;
+  body.appendChild(tr);
+});
+function money(n){return '$'+Math.round(n).toLocaleString();}
+function recalcBudget(){
+  let est=0,act=0;
+  document.querySelectorAll('#budget-body input').forEach(inp=>{
+    const v=parseFloat(inp.value)||0;
+    if(inp.dataset.t==='est')est+=v;else act+=v;
+  });
+  document.getElementById('bt-est').textContent=money(est);
+  document.getElementById('bt-act').textContent=money(act);
+  document.getElementById('roll-est').textContent=money(est);
+  document.getElementById('roll-est2').textContent=money(est);
+  document.getElementById('roll-act').textContent=money(act);
+  const v=act-est,vel=document.getElementById('roll-var');
+  vel.textContent=(v>=0?'+':'−')+money(Math.abs(v));
+  vel.className='v '+(act===0?'':(v>0?'over':'under'));
+}
+document.querySelectorAll('#budget-body input').forEach(inp=>inp.addEventListener('input',e=>{
+  store.set(`bud-${e.target.dataset.t}-${e.target.dataset.i}`,e.target.value);
+  recalcBudget();
+}));
+recalcBudget();
+
+/* fuel estimator */
+function recalcFuel(){
+  const mi=+document.getElementById('f-miles').value||0;
+  const reg=+document.getElementById('f-reg').value||0;
+  const prem=+document.getElementById('f-prem').value||0;
+  const seq=+document.getElementById('f-seq').value||1;
+  const x5=+document.getElementById('f-x5').value||1;
+  const cSeq=(mi/seq)*reg, cX5=(mi/x5)*prem;
+  document.getElementById('o-seq').textContent=money(cSeq);
+  document.getElementById('o-x5').textContent=money(cX5);
+  document.getElementById('o-fuel').textContent=money(cSeq+cX5);
+  return Math.round(cSeq+cX5);
+}
+['f-miles','f-reg','f-prem','f-seq','f-x5'].forEach(id=>
+  document.getElementById(id).addEventListener('input',recalcFuel));
+recalcFuel();
+document.getElementById('btn-fuel').addEventListener('click',()=>{
+  const total=recalcFuel();
+  const inp=document.querySelector('#budget-body input[data-t="est"][data-i="0"]');
+  inp.value=total;store.set('bud-est-0',total);recalcBudget();
+});
+document.getElementById('btn-reset').addEventListener('click',()=>{
+  if(!confirm('Clear all actual-spend entries? Estimates stay.'))return;
+  document.querySelectorAll('#budget-body input[data-t="act"]').forEach(inp=>{
+    inp.value='';store.set('bud-act-'+inp.dataset.i,'');});
+  recalcBudget();
+});
+</script>
+</body>
+</html>
